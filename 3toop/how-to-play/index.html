@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>How to play 3Toop</title>
-  <meta name="description" content="The rules of 3Toop: Street Flick Soccer, with blockers, attack items and tips for playing the CPU.">
+  <meta name="description" content="The rules of 3Toop: Street Flick Soccer, with blockers, attack items, the arenas and tips for playing the CPU.">
   <link rel="icon" href="/3toop/icon.png?v=2">
   <link rel="stylesheet" href="/style.css">
   <style>
@@ -84,6 +84,7 @@
       <li><a href="#match">The match</a></li>
       <li><a href="#blockers">Blockers</a></li>
       <li><a href="#attack">Attack items</a></li>
+      <li><a href="#arenas">Arenas</a></li>
       <li><a href="#cpu">Playing the CPU</a></li>
     </ul>
 
@@ -167,6 +168,11 @@
         <li>A draw? You can play <strong>Extra Time</strong>: one more turn
           each, on the same score. If that is a draw too, you can go again.</li>
       </ul>
+      <p>When the last turn ends the game calls <strong>FULL TIME</strong>, then
+      shows the result: <strong>WINNER</strong>, <strong>DEFEAT</strong> if the
+      CPU beat you, or <strong>DRAW</strong> with the offer of Extra Time.
+      <strong>Match Facts</strong> shows how the match went for each player.
+      The round pause button stops the match whenever you need a break.</p>
     </section>
 
     <section id="blockers">
@@ -178,8 +184,8 @@
 
       <figure>
         <img src="img/blockers.webp" width="960" height="540" loading="lazy"
-          alt="Three blockers in front of the goal: rubber, brick and wood, each with a health bar">
-        <figcaption>Rubber, brick and wood in front of the goal. The bar above each one is its health.</figcaption>
+          alt="Three pictures of the goal, each with one blocker in front of it: rubber, brick and wood, each with a health bar">
+        <figcaption>The three materials, one in each picture: rubber, brick and wood, each in one of the three places. The bar above each one is its health.</figcaption>
       </figure>
 
       <h3>Earn points</h3>
@@ -197,20 +203,22 @@
       <h3>Build</h3>
       <p>When your turn passes to your opponent, you get a few seconds to place
       <strong>one blocker</strong> in front of the goal, if you have the
-      points, or to skip. You can have only a few blockers standing at once,
-      and if you are behind on goals, everything costs less.</p>
+      points, or to tap <strong>Skip</strong>. You can have only one blocker
+      standing at a time, so a new one waits until your old one is broken or
+      worn away. If you are behind on goals, everything costs about a quarter
+      less.</p>
 
       <figure class="tray">
         <img src="img/build-tray.webp" width="540" height="525" loading="lazy"
           alt="The build window: your points at the top, three materials on the left and three places on the right">
         <figcaption>The build window: pick a material on the left, then one of the three places on
-        the right. Prices are blurred because they are still being tuned.</figcaption>
+        the right.</figcaption>
       </figure>
 
       <div class="materials">
-        <div class="material"><strong>Wood</strong><span>Cheap and solid.</span></div>
-        <div class="material"><strong>Brick</strong><span>Costs more. Ordinary hits barely mark it.</span></div>
-        <div class="material"><strong>Rubber</strong><span>The cheapest. Bounces balls off faster.</span></div>
+        <div class="material"><strong>Wood · 15</strong><span>Cheap and solid.</span></div>
+        <div class="material"><strong>Brick · 25</strong><span>Costs more. Ordinary hits barely mark it.</span></div>
+        <div class="material"><strong>Rubber · 12</strong><span>The cheapest. Bounces balls off faster.</span></div>
       </div>
 
       <h3>Break them</h3>
@@ -231,8 +239,8 @@
 
       <figure>
         <img src="img/charge.webp" width="1280" height="720" loading="lazy"
-          alt="At the start of a turn, magenta rings closed round each ball and round the ×6 chain counter under the timer">
-        <figcaption>The magenta ring fills as your chain grows. When it closes, your next shot is charged. (The attack tray's prices are blurred.)</figcaption>
+          alt="Mid-turn, magenta rings closed round the two balls that can be shot next and round the ×6 chain counter under the timer">
+        <figcaption>The magenta ring fills as your chain grows. When it closes, your next shot is charged.</figcaption>
       </figure>
 
       <figure>
@@ -244,31 +252,29 @@
       <div class="callout">On your turn your own blockers are hidden, so you can
       see the whole pitch.</div>
 
-      <h3>Puddles and oil</h3>
-      <p>Some arenas have hazards. A puddle slows a ball down and puts out a
-      burning shot. An oil slick lets a ball slide further than you expect. A
-      burning ball sets oil alight and clears it for the rest of the match.</p>
     </section>
 
     <section id="attack">
       <h2><span class="num">3</span>Attack items</h2>
       <p>At the start of your turn, before your first shot, the
-      <strong>Attack</strong> tray offers three power-ups. Buy one with your
-      points, or skip. It lasts for the rest of that turn, but a
+      <strong>Attack</strong> tray at the right edge of the screen offers three
+      power-ups. Tap one to buy it with your points, or tap
+      <strong>Skip</strong>. It lasts for the rest of that turn, but a
       <strong>foul ends it</strong>. One item per turn, and it takes the place
-      of charge while it lasts.</p>
+      of charge while it lasts. Behind on goals? Items cost about a quarter
+      less too.</p>
 
       <figure>
         <img src="img/attack-tray.webp" width="1280" height="720" loading="lazy"
-          alt="The start of a turn: Tap here to Start, and the Attack tray with Skip, fire, Heavy and Ghost">
-        <figcaption>The Attack tray at the start of your turn. Prices are blurred because they are still being tuned.</figcaption>
+          alt="The start of a turn: the Attack tray at the right edge, with Skip, fire, Heavy and Ghost and their prices">
+        <figcaption>The Attack tray at the start of your turn.</figcaption>
       </figure>
 
       <div class="items">
         <div class="item">
           <img src="img/icon-fire.webp" width="100" height="100" alt="">
           <div>
-            <h3>Fire</h3>
+            <h3>Fire · 10 points</h3>
             <p>Your shots burn. The first wooden or rubber blocker a burning
             ball hits is cleared, and that puts the fire out. Brick only
             scorches. A puddle puts out the shot, but the next shot that turn
@@ -278,7 +284,7 @@
         <div class="item">
           <img src="img/icon-heavy.webp" width="100" height="100" alt="">
           <div>
-            <h3>Heavy</h3>
+            <h3>Heavy · 8 points</h3>
             <p>Each ball you shoot is twice as heavy. It shoves the other balls
             further and hits blockers much harder, enough to break brick.</p>
           </div>
@@ -286,9 +292,9 @@
         <div class="item">
           <img src="img/icon-ghost.webp" width="100" height="100" alt="">
           <div>
-            <h3>Ghost</h3>
-            <p>Each shot passes straight through the first blocker it touches,
-            without harming it, then is solid again.</p>
+            <h3>Ghost · 10 points</h3>
+            <p>Each shot you take that turn passes straight through the first
+            blocker it touches, without harming it, then is solid again.</p>
           </div>
         </div>
       </div>
@@ -312,8 +318,28 @@
       </figure>
     </section>
 
+    <section id="arenas">
+      <h2><span class="num">4</span>Arenas</h2>
+      <p>Pick the arena in the match room. Five are on offer, each with its own
+      art; the goal and the rules are the same in all of them.</p>
+
+      <div class="levels">
+        <div class="level"><strong>Street</strong><span>Asphalt, a kerb and two posts. The classic.</span></div>
+        <div class="level"><strong>Coffee Shop</strong><span>A wooden desk with a ruler, pencils and pencil lines.</span></div>
+        <div class="level"><strong>Rainy Alley</strong><span>Wet ground and puddles that ripple in the rain.</span></div>
+        <div class="level"><strong>Streetball</strong><span>A worn basketball court under a mural.</span></div>
+        <div class="level"><strong>Parking Lot</strong><span>Asphalt with oil slicks.</span></div>
+      </div>
+
+      <h3>Puddles and oil</h3>
+      <p>A puddle slows a ball down and puts out a burning shot, though fire
+      you bought still lights your next shot that turn. An oil slick lets a
+      ball slide further than you expect. A burning ball sets oil alight and
+      clears it for the rest of the match.</p>
+    </section>
+
     <section id="cpu">
-      <h2><span class="num">4</span>Playing the CPU</h2>
+      <h2><span class="num">5</span>Playing the CPU</h2>
       <p>Pick the CPU’s level in <strong>Match Settings</strong>. It plays by
       exactly the same rules you do.</p>
 
@@ -328,6 +354,12 @@
         <img src="img/difficulty.webp" width="1280" height="720" loading="lazy"
           alt="The Difficulty Level menu: Easy, Normal, Hard, World Class">
       </figure>
+
+      <h3>Achievements</h3>
+      <p>Beat the CPU to unlock its level’s achievement. Each level also has
+      three harder ones: win without building a blocker, win without buying an
+      attack item, or win without either. They count only when blockers or
+      attack items are switched on, so you really have to turn them down.</p>
 
       <h3>Tips</h3>
       <ul class="rules">
