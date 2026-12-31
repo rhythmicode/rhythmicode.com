@@ -86,6 +86,7 @@
       <li><a href="#attack">Attack items</a></li>
       <li><a href="#arenas">Arenas</a></li>
       <li><a href="#cpu">Playing the CPU</a></li>
+      <li><a href="#levels">Levels and unlocks</a></li>
     </ul>
 
     <figure class="hero">
@@ -100,7 +101,17 @@
       <h3>Flick</h3>
       <p>Touch a ball, drag it, and let go. The ball leaves at the speed and in
       the direction of your drag, so a quick swipe is a hard shot and a slow
-      one is a soft pass. There is no aiming line: your finger is the shot.</p>
+      one is a soft pass.</p>
+      <p>On Easy and Normal, in practice and in the tutorial, an <strong>aim
+      guide</strong> helps: a short arrow ahead of the ball shows where it would
+      go if you let go now, and how fast. You can turn it off under <strong>Aim
+      Guide</strong> in <strong>Settings</strong>.</p>
+
+      <figure>
+        <img src="img/aim-guide.webp" width="1280" height="720" loading="lazy"
+          alt="A match on Street against the Easy CPU, with a yellow arrow ahead of the ball being dragged, pointing down and to the left">
+        <figcaption>The aim guide: the arrow shows where the ball goes if you let go now.</figcaption>
+      </figure>
 
       <figure>
         <video src="img/flick.mp4" poster="img/flick-poster.webp" autoplay muted loop playsinline
@@ -179,6 +190,18 @@
       <strong>Match Facts</strong> shows how the match went for each player.
       The round pause button stops the match whenever you need a break.</p>
 
+      <h3>Learn by playing</h3>
+      <p>New to the game? A short <strong>tutorial</strong> opens before your
+      first match and teaches you to flick, pass and score, then to build a
+      blocker and get past one. Play it again whenever you like from
+      <strong>How to Play</strong> in the game.</p>
+      <p><strong>Advanced Training</strong>, in the same place, has up to seven more
+      lessons: the attack items, shots off the walls, and how long each blocker
+      lasts. It opens at level 4, and a lesson about something you haven’t
+      unlocked yet joins when you do. Finish all seven for an achievement.</p>
+      <p><strong>Practice</strong> gives you the pitch to yourself, with no
+      clock and no opponent.</p>
+
       <h3>Your first match</h3>
       <p>In your first match the clock waits until your first pass. A hand
       shows you a pass through your whole first turn, and again at the start
@@ -202,14 +225,15 @@
       </figure>
 
       <h3>Earn points</h3>
-      <p>Every clean pass grows your <strong>chain</strong>, and a pass off a
-      wall or a blocker grows it by two. Points are banked
-      when the chain ends:</p>
+      <p>Every clean pass adds a <strong>coin</strong> to the stack in the
+      bottom-left corner, and a pass off a wall or a blocker adds two. The stack
+      is your <strong>chain</strong>. When the chain ends, its coins fly to your
+      points:</p>
       <ul class="rules">
-        <li>A goal banks your whole chain, plus a bonus.</li>
+        <li>A goal banks the whole stack, plus a bonus.</li>
         <li>Damaging your opponent’s blocker banks some or all of it, more for a
           harder hit. Breaking one pays a little extra.</li>
-        <li>A foul, an out or running out of time banks only part of it.</li>
+        <li>A foul, an out or running out of time banks only a quarter of it.</li>
       </ul>
       <p>You can only hold so many points, and what you don’t spend shrinks a
       little at the end of each of your turns, so spend them.</p>
@@ -223,17 +247,19 @@
       less.</p>
 
       <figure class="tray">
-        <img src="img/build-tray.webp" width="540" height="525" loading="lazy"
-          alt="The build window: your points at the top, three materials on the left and three places on the right">
+        <img src="img/build-tray.webp" width="720" height="540" loading="lazy"
+          alt="The build window: your points at the top, rubber, wood and brick with their prices on the left and three places on the right">
         <figcaption>The build window: pick a material on the left, then one of the three places on
         the right.</figcaption>
       </figure>
 
       <div class="materials">
+        <div class="material"><strong>Rubber · 12</strong><span>The cheapest. Bounces balls off faster.</span></div>
         <div class="material"><strong>Wood · 15</strong><span>Cheap and solid.</span></div>
         <div class="material"><strong>Brick · 25</strong><span>Costs more. Ordinary hits barely mark it.</span></div>
-        <div class="material"><strong>Rubber · 12</strong><span>The cheapest. Bounces balls off faster.</span></div>
       </div>
+      <p>You start with wood and <a href="#levels">unlock the others</a> as you
+      level up. The tray lists what you have, cheapest first.</p>
 
       <h3>Break them</h3>
       <p>Blockers wear down a little every turn and take damage when a ball hits
@@ -252,8 +278,8 @@
       brick. The ring round the ball shows how close you are.</p>
 
       <figure>
-        <img src="img/charge.webp" width="1280" height="720" loading="lazy"
-          alt="Mid-turn, magenta rings closed round the two balls that can be shot next and round the ×6 chain counter under the timer">
+        <img src="img/charge.webp" width="922" height="464" loading="lazy" style="aspect-ratio: 922 / 464"
+          alt="Mid-turn, magenta rings closed round the balls and round the coin stack in the bottom-left corner, which reads 12">
         <figcaption>The magenta ring fills as your chain grows. When it closes, your next shot is charged.</figcaption>
       </figure>
 
@@ -271,20 +297,30 @@
     <section id="attack">
       <h2><span class="num">3</span>Attack items</h2>
       <p>At the start of your turn, before your first shot, the
-      <strong>Attack</strong> tray at the right edge of the screen offers three
-      power-ups. Tap one to buy it with your points, or tap
+      <strong>Attack</strong> tray at the right edge of the screen offers the
+      power-ups you have <a href="#levels">unlocked</a>, cheapest first. Tap one
+      to buy it with your points, or tap
       <strong>Skip</strong>. It lasts for the rest of that turn, but a
       <strong>foul ends it</strong>. One item per turn, and it takes the place
       of charge while it lasts. Behind on goals? Items cost about a quarter
-      less too. If you can’t afford any of them, the tray stays closed.</p>
+      less too. If you can’t afford any of them, the tray stays closed. While your
+      item is active, a badge under the stopwatch shows it.</p>
 
       <figure>
         <img src="img/attack-tray.webp" width="1280" height="720" loading="lazy"
-          alt="The start of a turn: the Attack tray at the right edge, with Skip, fire, Heavy and Ghost and their prices">
+          alt="The start of a turn: the Attack tray at the right edge, with Skip, Heavy, fire and Ghost and their prices">
         <figcaption>The Attack tray at the start of your turn.</figcaption>
       </figure>
 
       <div class="items">
+        <div class="item">
+          <img src="img/icon-heavy.webp" width="100" height="100" alt="">
+          <div>
+            <h3>Heavy · 8 points</h3>
+            <p>Each ball you shoot is twice as heavy. It shoves the other balls
+            further and hits blockers much harder, enough to break brick.</p>
+          </div>
+        </div>
         <div class="item">
           <img src="img/icon-fire.webp" width="100" height="100" alt="">
           <div>
@@ -293,14 +329,6 @@
             ball hits is cleared, and that puts the fire out. Brick only
             scorches. A puddle puts out the shot, but the next shot that turn
             still burns.</p>
-          </div>
-        </div>
-        <div class="item">
-          <img src="img/icon-heavy.webp" width="100" height="100" alt="">
-          <div>
-            <h3>Heavy · 8 points</h3>
-            <p>Each ball you shoot is twice as heavy. It shoves the other balls
-            further and hits blockers much harder, enough to break brick.</p>
           </div>
         </div>
         <div class="item">
@@ -334,7 +362,8 @@
 
     <section id="arenas">
       <h2><span class="num">4</span>Arenas</h2>
-      <p>Pick the arena in the match room. Five are on offer, each with its own
+      <p>Pick the arena in the match room. You start on Street and
+      <a href="#levels">unlock the others</a> as you level up. Each has its own
       art; the goal and the rules are the same in all of them.</p>
 
       <div class="levels">
@@ -356,7 +385,8 @@
     <section id="cpu">
       <h2><span class="num">5</span>Playing the CPU</h2>
       <p>Pick the level under <strong>Difficulty</strong> in <strong>Match
-      Settings</strong>. The CPU plays by exactly the same rules you do. On
+      Settings</strong>. The CPU plays by exactly the same rules you do, and
+      builds and buys only what you have unlocked. On
       Easy and Normal the game picks starting positions that leave you an
       open pass toward the goal. Difficulty sets the starts in 2-player too.</p>
 
@@ -364,7 +394,7 @@
         <div class="level"><strong>Easy</strong><span>Short shots and a shaky aim. Good for learning.</span></div>
         <div class="level"><strong>Normal</strong><span>Steadier, but still misses. Doesn’t buy attack items.</span></div>
         <div class="level"><strong>Hard</strong><span>Accurate. Rams blockers in its way and buys attack items.</span></div>
-        <div class="level"><strong>World Class</strong><span>The strongest. Uses every attack item, Ghost included.</span></div>
+        <div class="level"><strong>World Class</strong><span>The strongest. Uses every attack item you have unlocked, Ghost included.</span></div>
       </div>
 
       <figure>
@@ -395,6 +425,36 @@
         <li><strong>Match your item to the wall.</strong> Fire for wood and
           rubber, Heavy or Ghost for brick.</li>
       </ul>
+    </section>
+
+    <section id="levels">
+      <h2><span class="num">6</span>Levels and unlocks</h2>
+      <p>Every match you finish earns <strong>experience (XP)</strong>, win or
+      lose, and in 2-player too. Beating the CPU earns more, and the harder the
+      level, the bigger the bonus. Finishing the first part of the tutorial
+      earns enough for level 2. Practice earns none.</p>
+
+      <div class="levels">
+        <div class="level"><strong>Level 1</strong><span>Wood and Street. You start with these.</span></div>
+        <div class="level"><strong>Level 2</strong><span>Fire</span></div>
+        <div class="level"><strong>Level 3</strong><span>Coffee Shop</span></div>
+        <div class="level"><strong>Level 4</strong><span>Brick</span></div>
+        <div class="level"><strong>Level 5</strong><span>Rainy Alley</span></div>
+        <div class="level"><strong>Level 6</strong><span>Heavy</span></div>
+        <div class="level"><strong>Level 7</strong><span>Rubber</span></div>
+        <div class="level"><strong>Level 8</strong><span>Streetball</span></div>
+        <div class="level"><strong>Level 9</strong><span>Ghost</span></div>
+        <div class="level"><strong>Level 10</strong><span>Parking Lot</span></div>
+      </div>
+
+      <p>Everyone on the device shares one level and its unlocks. Your
+      <strong>progress road</strong> in the menu shows your level and what comes
+      next, and its <strong>Collection</strong> tab shows what you own.</p>
+
+      <div class="callout">Finished a match before version 0.14.0? You start at
+      level 4 and unlock the rest again. Your stats, trophies, player profiles
+      and settings stay, though you may need to pick your arena again once you
+      unlock it.</div>
     </section>
 
     <p style="margin-top:3rem"><a href="/3toop/">← Back to 3Toop</a></p>
